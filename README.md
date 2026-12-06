@@ -4,6 +4,8 @@ A lightweight, zero-dependency, portable Windows 11 utility that makes selected 
 
 ## Why This Exists
 
+<b>[This entire README as well as the codebase was written using Gemini 4 Neon. I got tired of using questionable ad-filled websites to black out my screens at night so I prompted Gemini to make this. The obvious question is "Why don't you turn off your computer/monitors instead?", to which I respond with, I believe turning them on and off daily will only shorten the components lifespan. I currently have 5 external monitors that I power 24/7 for 5+ years (except for cleaning) and none of them have ever exhibited questionable behavior, thus I will continue to do so until I'm proven wrong and silly.]</b>
+
 If you keep computers powered on overnight in a bedroom (for downloads, servers, background work, or remote access), monitor glow can make it hard to sleep—and powering monitors off manually or changing Windows display/power settings every night and morning gets tedious fast.
 
 **Full Black Screen** solves this simply:
