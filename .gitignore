@@ -1,0 +1,6 @@
+MonitorBlackout.exe
+MonitorBlackout.ini
+*.tmp
+*.pdb
+.DS_Store
+__pycache__/
